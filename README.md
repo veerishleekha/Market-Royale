@@ -1,6 +1,6 @@
-# Market Royale - Apex Hunter Algorithm 🦈
+# Market Royale - Apex Hunter Algorithm 🥈 (Global Runner-Up)
 
-Welcome to the **Apex Hunter** algorithm repository, developed for the **Market Royale** algorithmic trading competition. 
+**Official Runner-Up Submission for the IEEE Market Royale Algorithmic Trading Competition.**
 
 This repository contains our elite, highly-optimized market-making strategy. We achieved top-tier performance by abandoning standard symmetric quoting and implementing aggressive adversarial microstructure tactics to mathematically dismantle clone strategies.
 
